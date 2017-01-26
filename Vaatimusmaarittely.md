@@ -64,7 +64,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 ## Sidosryhmäkuva (Stakeholder map)
 
 
-![](http://imgur.com/a/b3LAs)
+![](http://imgur.com/9rYZZ6V)
 
 ## Asiakaspolku (Customer Journey)
 
