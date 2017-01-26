@@ -75,7 +75,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakaspolku (Customer Journey)
 
-![](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Hyv%C3%A4-asiakas)
+[](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Asiakas)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
