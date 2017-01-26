@@ -68,7 +68,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakaspolku (Customer Journey)
 
-[Asiakas](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Asiakas)
+[Opiskelija](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Opiskelija)
 
 Opiskelija aloittaa tekemään opinnäytetyötä....
 
