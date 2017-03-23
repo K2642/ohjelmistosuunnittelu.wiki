@@ -50,20 +50,17 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-* opiskelijat
-             
-
-***
- Profiili 1
-- Profiili 2
-* vertaisarvioijat
-             * Profiili 3
-* ohjaajat
-             Profiili 4
-* toimeksiantaja
-             Profiili 5
-* mahdolliset hakkerit
-             Profiili 6
+* Opiskelijat
+  * profiili 1
+  * profiili 2
+* Vertaisarvioijat
+  * profiili 3
+* Ohjaajat
+  * profiili 4
+* Toimeksiantaja
+  * profiili 5
+* Mahdolliset hakkerit
+  * profiili 6
 
 ## Sidosryhmäkuva (Stakeholder map)
 
