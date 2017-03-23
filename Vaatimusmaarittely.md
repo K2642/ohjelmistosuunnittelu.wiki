@@ -54,7 +54,7 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
              Profiili 1
              Profiili 2
 * vertaisarvioijat
-             Profiili 3
+             * Profiili 3
 * ohjaajat
              Profiili 4
 * toimeksiantaja
