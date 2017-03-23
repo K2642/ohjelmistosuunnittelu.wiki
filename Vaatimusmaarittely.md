@@ -18,25 +18,35 @@
 * [Lähteet]()
 
 ## Johdatus
-
+Toimeksiantona on rakentaa vaatimusmäärittely Jyväskylän Ammattikorkeakoulun opinnäytetyö käsittely- ja arvosteluprosessiin. Tavoitteena on muokata koko opinnäytetyön valmistumisprosessi sähköiseksi.
 
 
 ### Palvelukuvaus
+Jyväskylän Ammattikorkeakoulusta valmistumiseen vaaditaan opinnäytetyö. Opinnäytetyön arviointiprosessi tehdään tällä hetkellä manuaalisesti.
 
+Tavoitteena olisi saada aikaan sovellus, mitä voisi hyödyntää kaikissa koulutusyksiköissä. Näin opinnäytetöitä olisi helpompi arvioida, sekä opinnäytetöistä saatuja arvosanoja on helpompi arkistoida ja silmäillä.
 
+Sovelluksen ominaisuuksia:
+
+* pystyä tallentamaan opinnäytetyöhön osallistuvien nimet ja yhteystiedot
+* lähettää ja vastaanottaa kommentteja ja opinnäytetyön korjattuja versioita
+* laskea saatujen arvioiden mukaan painotettu keskiarvo
 
 ### Vaatimusmäärittelytyön tilaaja
 
-
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-
+Minä
 
 ## Asiakastarina
 
-Karo Saharinen antoi tehtäväksi.......
+Opiskelija X on sopinut työnantajan kanssa opinnäytetyön tekemisestä ja esittää ehdotuksen koulutusvastaavalle. Koulutusvastaava hyväksyy aiheen ja määrää työlle kaksi ohjaajaa.
 
+Opiskelija X tekee työtään sovitussa aikataulussa ja kun se alkaa olemaan valmis hän lähettää sen ohjaajalle 1, joka arvioi sen uudella arviointityökalulla. Arviointityökalu sitten lähettää tiedot opinnäytetyöstä opiskelijalle itselleen, työn tilaajalle, 1. ja 2. ohjaajalle, sekä vertaisarvioijalle.
+
+Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Kun arvioit on saatu, työkalu laskee keskiarvon opinnäytetyölle. Tämän jälkeen opinnäytetyö arvioidaan vielä palaverissa minkä perusteella opiskelija X saa numeron opinnäytetyöstään.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
