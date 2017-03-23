@@ -18,7 +18,7 @@
 * [Lähteet]()
 
 ## Johdatus
-Toimeksiantona on rakentaa vaatimusmäärittely Jyväskylän Ammattikorkeakoulun opinnäytetyö käsittely- ja arvosteluprosessiin. Tavoitteena on muokata koko opinnäytetyön valmistumisprosessi sähköiseksi.
+Toimeksiantona on rakentaa vaatimusmäärittely Jyväskylän Ammattikorkeakoulun opinnäytetyö käsittely- ja arvosteluprosessiin. Tavoitteena on muokata koko opinnäytetyön arvioimisprosessi sähköiseksi.
 
 
 ### Palvelukuvaus
