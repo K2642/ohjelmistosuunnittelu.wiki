@@ -51,16 +51,16 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 * Opiskelijat
-  * profiili 1
-  * profiili 2
+  * [profiili 1](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Profiili-1)
+  * [profiili 2](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Profiili-2)
 * Vertaisarvioijat
-  * profiili 3
+  * [profiili 3](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Profiili-3)
 * Ohjaajat
-  * profiili 4
+  * [profiili 4](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Profiili-4)
 * Toimeksiantaja
-  * profiili 5
+  * [profiili 5](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Profiili-5)
 * Mahdolliset ongelmien aiheuttajat
-  * profiili 6
+  * [profiili 6](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Profiili-6)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
