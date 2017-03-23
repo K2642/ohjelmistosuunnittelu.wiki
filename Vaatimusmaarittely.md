@@ -46,11 +46,21 @@ Opiskelija X on sopinut työnantajan kanssa opinnäytetyön tekemisestä ja esit
 
 Opiskelija X tekee työtään sovitussa aikataulussa ja kun se alkaa olemaan valmis hän lähettää sen ohjaajalle 1, joka arvioi sen uudella arviointityökalulla. Arviointityökalu sitten lähettää tiedot opinnäytetyöstä opiskelijalle itselleen, työn tilaajalle, 1. ja 2. ohjaajalle, sekä vertaisarvioijalle.
 
-Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Kun arvioit on saatu, työkalu laskee keskiarvon opinnäytetyölle. Tämän jälkeen opinnäytetyö arvioidaan vielä palaverissa minkä perusteella opiskelija X saa numeron opinnäytetyöstään.
+Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Kun arvioit on saatu, työkalu laskee keskiarvon opinnäytetyölle. Tämän jälkeen opinnäytetyö arvioidaan vielä palaverissa, minkä perusteella opiskelija X saa numeron opinnäytetyöstään.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-
+* opiskelijat
+             Profiili 1
+             Profiili 2
+* vertaisarvioijat
+             Profiili 3
+* ohjaajat
+             Profiili 4
+* toimeksiantaja
+             Profiili 5
+* mahdolliset hakkerit
+             Profiili 6
 
 ## Sidosryhmäkuva (Stakeholder map)
 
