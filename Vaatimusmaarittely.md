@@ -51,8 +51,9 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 * opiskelijat
-             |Profiili 1|
-             |Profiili 2|
+             
+- Profiili 1
+- Profiili 2
 * vertaisarvioijat
              * Profiili 3
 * ohjaajat
