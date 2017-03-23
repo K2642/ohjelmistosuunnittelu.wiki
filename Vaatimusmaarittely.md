@@ -52,7 +52,9 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 
 * opiskelijat
              
-- Profiili 1
+
+***
+ Profiili 1
 - Profiili 2
 * vertaisarvioijat
              * Profiili 3
