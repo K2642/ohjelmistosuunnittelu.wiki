@@ -59,7 +59,7 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
   * profiili 4
 * Toimeksiantaja
   * profiili 5
-* Mahdolliset hakkerit
+* Mahdolliset ongelmien aiheuttajat
   * profiili 6
 
 ## Sidosryhmäkuva (Stakeholder map)
