@@ -99,13 +99,15 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 |:-:|:-:|
 | REQ001 | Sovelluksen täytyy toimia kaikilla selaimilla | 
 | REQ002 | Täytyy hakea tiedot nopeasti |  
- 
+| REQ003 | Toimii vaikka paljon käyttäjiä samaan aikaan |  
 
 ### Luotettavuus?
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ001 | Varmuuskopioita tarpeeksi | 
+| REQ002 | Toimii vaikka paljon käyttäjiä samaan aikaan | 
+
 
 ### Tietoturva?
 
@@ -129,32 +131,9 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-
-## Julkaisun suunnitelma
-
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-
-
+| [Ominaisuus 1 (sisäänkirjautuminen)](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Ominaisuus-1) | Erittäin tärkeä| Pakko toimia sovitulla tavalla |
+| [Ominaisuus 2 (työn lataaminen järjestelmään)](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Ominaisuus-2) |Erittäin tärkeä | Tulee tukea eri tiedostomuotoja|
+| [Ominaisuus 3 (arviointi)](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Ominaisuus-3) |Tärkeä | Tärkeää noudattaa sovittua kaavaa |
 
 
 
