@@ -24,9 +24,9 @@ Toimeksiantona on rakentaa vaatimusmäärittely Jyväskylän Ammattikorkeakoulun
 ### Palvelukuvaus
 Jyväskylän Ammattikorkeakoulusta valmistumiseen vaaditaan opinnäytetyö. Opinnäytetyön arviointiprosessi tehdään tällä hetkellä manuaalisesti.
 
-Tavoitteena olisi saada aikaan sovellus, mitä voisi hyödyntää kaikissa koulutusyksiköissä. Näin opinnäytetöitä olisi helpompi arvioida, sekä opinnäytetöistä saatuja arvosanoja on helpompi arkistoida ja silmäillä.
+Tavoitteena olisi saada aikaan sähköinen palvelu, mitä voisi hyödyntää kaikissa koulutusyksiköissä. Näin opinnäytetöitä olisi helpompi arvioida, sekä opinnäytetöistä saatuja arvosanoja on helpompi arkistoida ja silmäillä.
 
-Sovelluksen ominaisuuksia:
+Arviointityökalun ominaisuuksia:
 
 * pystyä tallentamaan opinnäytetyöhön osallistuvien nimet ja yhteystiedot
 * lähettää ja vastaanottaa kommentteja ja opinnäytetyön korjattuja versioita
@@ -88,25 +88,37 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 | REQ003 | Työtä ei voi palauttaa kirjautumatta |  
 | REQ004 | Työn palautuksesta kuittaus | 
 | REQ005 | Opinnäytetyö koko ajan luettavissa |  
-| REQ006 | Täytyy voida nähdä ketkä ovat työn arvioineet |  
+| REQ006 | Järjestelmän täytyy pystyä ilmoittamaan jos tarkastus jää "roikkumaan" |  
+| REQ007 | Jokaisesta arvioinnista tulee kuittaus |  
+| REQ008 | Muokkausmahdollisuus(esim. uusi ohjaaja) |  
+| REQ009 | Mahdollisuus lukea opinnäytetyötä ilman, että lataa sen aina koneelle |  
+| REQ0010 | Mahdollisuus poistaa opinnäytetyö järjestelmästä esim. jos opiskelijalla tapahtuu jotain |  
+
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ001 | Palvelun täytyy toimia kaikilla selaimilla | 
+| REQ002 | Palvelun pitää toimia kaikkialla |  
+| REQ003 | Palvelun tulee ilmoittaa kaikille osapuolille muutoksista | 
+| REQ004 | Palvelu ei saa kaatua, niin että tiedot häviää | 
+| REQ005 | Ylläpito|  
 
 ### Suorituskyky? (Performance)
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ001 | Sovelluksen täytyy toimia kaikilla selaimilla | 
-| REQ002 | Täytyy hakea tiedot nopeasti |  
-| REQ003 | Toimii vaikka paljon käyttäjiä samaan aikaan |  
+| REQ001 | Täytyy hakea tiedot nopeasti |  
+| REQ002 | Toimii vaikka paljon käyttäjiä samaan aikaan |  
 
 ### Luotettavuus?
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ001 | Varmuuskopioita tarpeeksi | 
-| REQ002 | Toimii vaikka paljon käyttäjiä samaan aikaan | 
+
 
 
 ### Tietoturva?
