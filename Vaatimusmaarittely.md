@@ -72,21 +72,6 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 [[https://github.com/K2642/ohjelmistosuunnittelu/blob/master/asiakaspolku.png]]
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 
@@ -96,65 +81,38 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ001 | Täytyy voida kirjautua Asio- tunnuksilla |
+| REQ002 | Kielivalinnat (englanti,suomi,ruotsi) | 
+| REQ003 | Työtä ei voi palauttaa kirjautumatta |  
+| REQ004 | Työn palautuksesta kuittaus | 
+| REQ005 | Opinnäytetyö koko ajan luettavissa |  
+| REQ006 | Täytyy voida nähdä ketkä ovat työn arvioineet |  
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-
-
 ### Suorituskyky? (Performance)
 
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ001 | Sovelluksen täytyy toimia kaikilla selaimilla | 
+| REQ002 | Täytyy hakea tiedot nopeasti |  
+ 
 
 ### Luotettavuus?
 
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ001 | Varmuuskopioita tarpeeksi | 
 
 ### Tietoturva?
 
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
-### Käytettävyys
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ001 | Yhteys aina salattu | 
+| REQ002 | Backuppeja säännöllisin väliajoin |  
 
 
 ## Palvelu MockUp-prototyyppi
