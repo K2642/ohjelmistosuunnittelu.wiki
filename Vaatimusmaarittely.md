@@ -65,7 +65,7 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 ## Sidosryhmäkuva (Stakeholder map)
 
 
-![](http://imgur.com/XSy4ymF)
+[[https://github.com/K2642/ohjelmistosuunnittelu/blob/master/sidosryhma.png]]
 
 ## Asiakaspolku (Customer Journey)
 
