@@ -69,11 +69,7 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 
 ## Asiakaspolku (Customer Journey)
 
-[Opiskelija](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Opiskelija)
-
-Opiskelija aloittaa tekemään opinnäytetyötä....
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+[[https://github.com/K2642/ohjelmistosuunnittelu/blob/master/asiakaspolku.png]]
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
