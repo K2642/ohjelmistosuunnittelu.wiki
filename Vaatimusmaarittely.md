@@ -74,7 +74,8 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-
+* [Sisäänkirjautuminen](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Use-Case-1)
+* [Työn lataaminen](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Use-Case-2)
 
 
 
