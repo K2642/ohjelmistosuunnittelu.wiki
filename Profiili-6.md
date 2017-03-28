@@ -5,4 +5,4 @@ Hakkeri on henkilö, joka yrittää parhaansa mukaan aiheuttaa ongelmia.
 Mahdolliset ongelman aiheuttajat.
 
 ### Välineet:
-Töissä loistavat välineet työntekijöille.
+Kotona loistavat välineet
