@@ -3,9 +3,9 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](Asiakastarina)
+* [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva](Sidosryhmäkuva (Stakeholder map))
+* [Sidosryhmäkuva]()
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
