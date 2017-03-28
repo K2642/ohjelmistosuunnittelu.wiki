@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
+* [Asiakastarina](Asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
@@ -12,10 +12,8 @@
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+
 
 ## Johdatus
 Toimeksiantona on rakentaa vaatimusmäärittely Jyväskylän Ammattikorkeakoulun opinnäytetyö käsittely- ja arvosteluprosessiin. Tavoitteena on muokata koko opinnäytetyön arvioimisprosessi sähköiseksi.
