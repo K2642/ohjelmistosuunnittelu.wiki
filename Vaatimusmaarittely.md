@@ -154,34 +154,14 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+| REQ001 | [Sisäänkirjautuminen](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Testitapaus-1.-Sis%C3%A4%C3%A4nkirjautuminen) | 
+| REQ004 | [Työn palautuksesta kuittaus](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Testitapaus-2.-Ty%C3%B6n-lataaminen-palveluun) | 
+| REQ001 | [Selaimet](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Testitapaus-3.-Eri-selaimet) | 
+| REQ002 | [Kielivalinnat](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Testitapaus-4.-Kielivalinnat) | 
+| REQ005 | [Aina luettavissa](https://github.com/K2642/ohjelmistosuunnittelu/wiki/Testitapaus-5.-Opinn%C3%A4ytety%C3%B6-koko-ajan-luettavissa) |
 
 
 
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-
-### Dokumentit, standardit ja lähteet
-
-
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
 
