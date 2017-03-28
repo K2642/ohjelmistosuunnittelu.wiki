@@ -134,8 +134,8 @@ Tämän jälkeen jokainen arvioija käy kirjaamassa oman arvionsa työkaluun. Ku
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
-
+![](https://github.com/K2642/ohjelmistosuunnittelu/blob/master/etusivu.PNG)
+[Mockup](https://ninjamock.com/s/N3KKL)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
