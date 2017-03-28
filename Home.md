@@ -13,7 +13,7 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * K2642
-* Versionumero X.Y.Z
+* Versionumero 0.0.1
 * [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
 
 
