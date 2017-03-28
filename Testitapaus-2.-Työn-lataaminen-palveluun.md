@@ -1,6 +1,6 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: Tuomas ojala
+  * Testitapauksen suunnittelija: Tuomas Ojala
   * Testitapauksen hyväksyjä: Koulutusvataava
   * Luontipvm : 28.03.2017
 
